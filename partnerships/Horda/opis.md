@@ -4,7 +4,7 @@
 |---------------|------|
 | 🔗 Serwer | [Dołącz na serwer](https://discord.gg/43rMsV9HG7) |
 | 📄 Reklama (GitHub) | [Zobacz](reklama.md) |
-| 📢 Reklama (na kanale) | [Zobacz]() |
+| 📢 Reklama (na kanale) | [Zobacz](https://discord.com/channels/863151082779312128/867423521227145256/1587143885270946063) |
 | 👤 Partner/rzy | OsU (<@1561050080809721942>)|
 | 🛠️ Realizator | coffdage (<@1243981728272613449>) |
 | 📊 Zrealizowane partnerstwa | **19** |
