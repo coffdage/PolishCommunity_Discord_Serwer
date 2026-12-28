@@ -1,28 +1,19 @@
-# 🌨️❄️ 𝒁𝒊𝒎𝒐𝒘𝒆 ⛄ 𝑹𝒆𝒌𝒍𝒂𝒎𝒚 ❄️🌨️
-> ✩ Poszukujesz idealnego serwera *reklamowego*, na którym widnieje wspaniała społeczność?
-> • Dłużej nie szukaj! Dołącz do 𝒏𝒂𝒔
-### ───────୨⋆｡‧˚❆☃️❆˚‧｡⋆ৎ───────
-## ❄️❔❄️ 𝑪𝑶 𝑶𝑭𝑬𝑹𝑼𝑱𝑬𝑴𝒀 ❄️❔❄️
-> 
-「 ✦ 𝑲𝒐𝒏𝒌𝒖𝒓𝒔𝒚 ✦ 」- Częste konkursy, i giveaway'e. Wielkie nagrody, małe wymagania!
-「 ✦ 𝑺𝒕𝒓𝒆𝒇𝒂 4𝒇𝒖𝒏 ✦ 」- Wiele kanałów do zabawy, z członkami, jak i botami!
-「 ✦ 𝑬𝒌𝒐𝒏𝒐𝒎𝒊𝒂 ✦ 」- Autorska ekonomia, z wieloma nagrodami! Serwerowe, Reklamy, na pewno znajdziesz coś dla *siebie*
-「 ✦ 𝑨𝒕𝑴𝒐𝑺𝒇𝑬𝒓𝑨 ✦ 」- Miła społeczność, która bardzo ciepło Cię przyjmie ❦
-「 ✦ 𝑺𝒕𝒓𝒆𝒇𝒂 𝑷𝒐𝒎𝒐𝒄𝒚 ✦ 」- Rozbudowany system zgłoszeń, a także szybka Administracja, gotowa Ci pomóc w każdej chwili
-「 ✦ 𝑺𝒛𝒚𝒃𝒌𝒂 𝒘𝒔𝒑𝒐𝒍𝒑𝒓𝒂𝒄𝒂 ✦ 」- realizatorzy, którzy chętnie zawrą z Tobą partnerstwo!
-「 ✦ 𝑨𝒖𝒕𝒐𝒓𝒔𝒌𝒊𝒆 𝑩𝒐𝒕𝒚 ✦ 」- Boty, które pozwalają na unikalne doznania!
-「 ✦ 𝒌𝒂𝒏𝒂𝒍𝒚 𝒓𝒆𝒌𝒍𝒂𝒎𝒐𝒘𝒆 ✦ 」- Mnóstwo kanałów reklamowych, które pozwolą wypromować Twój serwer!
-「 ✦ 𝑳𝒂𝒕𝒘𝒆 𝒘𝒚𝒑𝒓𝒐𝒎𝒐𝒘𝒂𝒏𝒊𝒆 𝒔𝒊𝒆 ✦ 」- Wiele sposobów na reklamowanie serwera, za darmo - jak i płatnie!
-### ───────୨⋆｡‧˚❆☃️❆˚‧｡⋆ৎ───────
-## ❄️❔❄️ 𝑲𝑶𝑮𝑶 𝑺𝒁𝑼𝑲𝑨𝑴𝒀 ❄️❔❄️
-> 
-✦***Administracji*** -  która pilnuje porządku
-✦***Realizatorów*** -  kasa na partnerstwa
-✦***Partnerstw*** - promujmy się nawzajem
-✦**Boosterów*** -  wesprzyj nasz serwer
-✦***Miła Społeczność*** - rozwijajmy Nasz serwer
-✦***Ciebie*** - Wspaniałą osobę!
-### ───────୨⋆｡‧˚❆☃️❆˚‧｡⋆ৎ───────
-𝑵𝒊𝒆 𝒘𝒊𝒆𝒓𝒛𝒚𝒔𝒛? 𝒔𝒑𝒓𝒂𝒘𝒅𝒛 𝒔𝒂𝒎! 𝑵𝒊𝒆 𝒑𝒐𝒛𝒂𝒍𝒖𝒋𝒆𝒔𝒛
--# *gif:*https://giphy.com/gifs/vZeuprCarBQPL2P8sq
--# Link: 🥶 https://discord.gg/43rMsV9HG7 🥶
+┏━━•❃°•°❀°•°❃•━━┓
+# 🎄HORDA🎄
+┗━━•❃°•°❀°•°❃•━━┛
+## __💸  ・ **DOŁĄCZ DO NAS  BO AKTUALNIE MAMY KONKURS NA 100ZŁ!**・   💸 __
+
+#  ❄️・CO PRZYGOTOWALIŚMY DLA CIEBIE?・ ❄️
+🎁 `➜` **Limitowane role za darmo** – zdobywaj wyjątkowe wyróżnienia!
+🎉 `➜` **Regularne eventy i konkursy** – świetna zabawa oraz ciekawe nagrody!
+🛡️ `➜` **Bezpieczna społeczność** – dbamy o komfort i dobrą atmosferę!
+💜 `➜` **Przyjazna ekipa** – poznawaj nowych ludzi i nawiązuj znajomości!
+🧑‍🎄 `➜` **Pomocni użytkownicy** – zawsze możesz liczyć na wsparcie innych!
+💰 `➜` **Rozbudowana ekonomia** – zarabiaj, handluj i rozwijaj się!
+🔕 `➜` **Minimum niepotrzebnych pingów** – szanujemy Twój spokój!
+🤝 `➜` **Możliwość współpracy** – poznawaj inne społeczności i rozwijaj swój serwer!
+📚 `➜` **Wiedza o Discordzie** – odkrywaj funkcje, ciekawostki i możliwości platformy!
+## 🎅・NIE ZOSTAWAJ SAM NA ŚWIĘTA! ・ 🎅
+🥂  **Dołącz do naszej społeczności, poznaj nowych znajomych i zostań częścią nas!**  🥂
+❄️  **LINK DO SERWERA:** ➜ https://discord.gg/UzjVFFSpTu ❄️
+🎄  **BANERY ZAPROSZENIOWE:** ➜  [Horda_zima_gif](https://media.discordapp.net/attachments/1412826206029742172/1574020699205664811/horda_zima_1.gif?aex=6b042082&is=6b02cf02&hm=5ae63918c004523758f774de11beacca26b399d76e034cef088f82b3ed881511)  [Horda_gif](https://media.discordapp.net/attachments/1412826206029742172/1573668607114616953/Horda_.gif?ex=6b038159&is=6b022fd9&hm=dd90a72a265ab11d6e41fc8a36946b34ebdbac272ad00c938b0d7c8d40addedd) ➜🎄
